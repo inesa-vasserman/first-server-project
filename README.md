@@ -136,7 +136,7 @@ Example for a model:
 
 ```javascript
 // models/bookModel.js
-import { readDatabase, writeDatabase } from "../utils/fileUtils.js";
+import {readDatabase, writeDatabase} from '../utils/fileUtils.js';
 
 // this is a simple object with some functions!
 const bookModel = {
@@ -162,7 +162,7 @@ Controllers should handle the request/response cycle and use the models to acces
 
 ```javascript
 // controllers/bookController.js
-import bookModel from "../models/bookModel.js";
+import bookModel from '../models/bookModel.js';
 
 const bookController = {
   getAllBooks: async function (req, res) {
@@ -170,7 +170,7 @@ const bookController = {
       const books = await bookModel.getAllBooks();
       res.json(books);
     } catch (error) {
-      res.status(500).json({ error: error.message });
+      res.status(500).json({error: error.message});
     }
   },
 
@@ -186,13 +186,13 @@ Create route files to define API endpoints and connect them to controller functi
 
 ```javascript
 // routes/bookRoutes.js
-import express from "express";
-import bookController from "../controllers/bookController.js";
+import express from 'express';
+import bookController from '../controllers/bookController.js';
 
 const router = express.Router();
 
 // define some routes for book controller
-router.get("/", bookController.getAllBooks);
+router.get('/', bookController.getAllBooks);
 
 // implement the rest of the routes...
 
@@ -203,10 +203,10 @@ export default router;
 
 ```javascript
 // app.js
-import express from "express";
-import cors from "cors";
-import bookRoutes from "./routes/bookRoutes.js";
-import collectionRoutes from "./routes/collectionRoutes.js";
+import express from 'express';
+import cors from 'cors';
+import bookRoutes from './routes/bookRoutes.js';
+import collectionRoutes from './routes/collectionRoutes.js';
 
 const app = express();
 
@@ -216,19 +216,19 @@ app.use(express.json());
 app.use(cors());
 
 // our routes!
-app.use("/api/books", bookRoutes);
-app.use("/api/collections", collectionRoutes);
+app.use('/api/books', bookRoutes);
+app.use('/api/collections', collectionRoutes);
 
-app.get("/", (req, res) => {
+app.get('/', (req, res) => {
   res.send(
-    "Welcome to the bookshelf api! Use /api/books or /api/collections to access resources",
+    'Welcome to the bookshelf api! Use /api/books or /api/collections to access resources',
   );
 });
 
 // if our server detects an error, we can handle it!
 app.use((err, req, res, next) => {
   console.error(err.stack);
-  res.status(500).json({ error: "Something went wrong!" });
+  res.status(500).json({error: 'Something went wrong!'});
 });
 
 export default app;
@@ -237,7 +237,7 @@ export default app;
 ```javascript
 // server.js
 // which is our point of entry
-import app from "./app.js";
+import app from './app.js';
 
 const PORT = process.env.PORT || 3000;
 
