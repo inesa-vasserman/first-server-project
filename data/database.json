@@ -7,7 +7,8 @@
       "year": 1960,
       "genre": "Fiction",
       "rating": 4.5,
-      "isRead": true
+      "isRead": true,
+      "cover": "https://covers.openlibrary.org/b/id/10958317-L.jpg"
     },
     {
       "id": "2",
@@ -16,7 +17,8 @@
       "year": 1949,
       "genre": "Dystopian Fiction",
       "rating": 4.7,
-      "isRead": true
+      "isRead": true,
+      "cover": "https://m.media-amazon.com/images/I/71kxa1-0mfL.jpg"
     },
     {
       "id": "3",
@@ -25,7 +27,8 @@
       "year": 1937,
       "genre": "Fantasy",
       "rating": 4.8,
-      "isRead": false
+      "isRead": false,
+      "cover": "https://m.media-amazon.com/images/I/91b0C2YNSrL.jpg"
     },
     {
       "id": "4",
@@ -34,7 +37,8 @@
       "year": 1925,
       "genre": "Fiction",
       "rating": 4.2,
-      "isRead": true
+      "isRead": true,
+      "cover": "https://m.media-amazon.com/images/I/81af+MCATTL.jpg"
     },
     {
       "id": "5",
@@ -43,7 +47,8 @@
       "year": 1813,
       "genre": "Romance",
       "rating": 4.4,
-      "isRead": false
+      "isRead": false,
+      "cover": "https://m.media-amazon.com/images/I/81OthjkJBuL.jpg"
     }
   ],
   "collections": [
@@ -51,19 +56,41 @@
       "id": "1",
       "name": "Classics",
       "description": "Classic literature must-reads",
-      "bookIds": ["1", "2", "4", "5"]
+      "bookIds": [
+        "1",
+        "2",
+        "4",
+        "5"
+      ]
     },
     {
       "id": "2",
       "name": "Fantasy Worlds",
       "description": "Magical stories and adventures",
-      "bookIds": ["3"]
+      "bookIds": [
+        "3"
+      ]
     },
     {
       "id": "3",
       "name": "Reading List",
       "description": "Books I want to read soon",
-      "bookIds": ["3", "5"]
+      "bookIds": [
+        "3",
+        "5"
+      ]
+    },
+    {
+      "id": "1764872760719",
+      "name": "New Collection",
+      "description": "Created from UI",
+      "bookIds": []
+    },
+    {
+      "id": "1764872761816",
+      "name": "New Collection",
+      "description": "Created from UI",
+      "bookIds": []
     }
   ]
 }
